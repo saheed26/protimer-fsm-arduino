@@ -35,7 +35,8 @@ The application consists of the following states:
 State transitions are implemented using function-pointer state handlers.
 
 ### State Diagram
-The state diagram is available in the `docs/` folder.
+The state diagram is available in the `docs/` folder.  
+**It was drawn using Astah UML software.**
 
 ## Software Architecture
 
